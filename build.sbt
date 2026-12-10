@@ -6,7 +6,7 @@ scalaVersion := "3.10.1"
 
 libraryDependencies ++= Seq(
   "dev.zio" %% "zio"                 % "2.1.27",
-  "dev.zio" %% "zio-config-typesafe" % "4.1.2",
+  "dev.zio" %% "zio-config-typesafe" % "4.1.3",
   "dev.zio" %% "zio-http"            % "3.12.0",
   "org.slf4j" % "slf4j-simple"       % "2.0.20",
 )
@@ -20,4 +20,4 @@ javaOptions += "-Djava.net.preferIPv4Stack=true"
 // SkillsJars: extract agent Skills with `./sbta extractSkillsJars`
 skillsJarsOutputDir := Some(file(".kiro/skills"))
 
-libraryDependencies += "com.jamesward" % "skills" % "0.0.30" % Skills
+libraryDependencies += "com.jamesward" % "skills" % "0.0.32" % Skills
